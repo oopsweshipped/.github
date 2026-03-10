@@ -3,14 +3,10 @@
 A playful, developer-themed software studio for fun and experimental apps.  
 We build mobile apps, backend services, and quirky tech projects.
 
----
-
 ## About This Organization
 
 This repository serves as the **public landing page** for our projects.  
 The **core code** is maintained in private repositories to keep our products secure.
-
----
 
 ## Current Projects
 
@@ -22,8 +18,6 @@ The **core code** is maintained in private repositories to keep our products sec
   - [Google Play Link](https://play.google.com/store/apps/details?id=xxx)  -->
 
 - **Other projects** coming soon…  
-
----
 
 ## Philosophy
 
@@ -43,7 +37,6 @@ We embrace developer culture, experimentation, and learning through real product
 
 -->
 
----
 
 ## Notes
 
